@@ -315,7 +315,40 @@ footer {
     .project-container {
         grid-template-columns: 1fr;
     }
+/* CONTACT CARDS SAME SIZE */
 
+#contact .skills-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+#contact .skill-card {
+    min-height: 130px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    width: 100%;
+    text-align: center;
+}
+
+#contact .skill-card h2 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+#contact .skill-card a {
+    font-size: 14px;
+    word-break: break-word;
+}
+
+@media (max-width: 768px) {
+    #contact .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
     section {
         padding: 65px 7%;
     }
