@@ -1,52 +1,38 @@
-// BACK TO TOP BUTTON
+// Smooth scrolling for navigation links
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener("click", function (e) {
+        const target = document.querySelector(this.getAttribute("href"));
 
-const backToTop = document.getElementById("backToTop");
-
-window.addEventListener("scroll", function () {
-
-    if (window.scrollY > 300) {
-        backToTop.style.display = "block";
-    } else {
-        backToTop.style.display = "none";
-    }
-
-});
-
-backToTop.addEventListener("click", function () {
-
-    window.scrollTo({
-        top: 0,
-        behavior: "smooth"
+        if (target) {
+            e.preventDefault();
+            target.scrollIntoView({
+                behavior: "smooth"
+            });
+        }
     });
-
 });
 
+// Scroll reveal animation
+const sections = document.querySelectorAll(".section");
 
-// CONTACT FORM
-
-const contactForm = document.querySelector(".message-box form");
-
-contactForm.addEventListener("submit", function (event) {
-
-    event.preventDefault();
-
-    const formData = new FormData(contactForm);
-
-    const name = formData.get("Name");
-    const email = formData.get("Email");
-    const subject = formData.get("Subject");
-    const message = formData.get("Message");
-
-    const mailBody =
-        "Name: " + name +
-        "\nEmail: " + email +
-        "\n\nMessage: " + message;
-
-    const mailLink =
-        "mailto:gmonisha5703@gmail.com" +
-        "?subject=" + encodeURIComponent(subject || "Portfolio Contact") +
-        "&body=" + encodeURIComponent(mailBody);
-
-    window.location.href = mailLink;
-
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+        }
+    });
+}, {
+    threshold: 0.1
 });
+
+sections.forEach(section => {
+    observer.observe(section);
+});
+
+// Footer year
+const footerText = document.querySelector("footer p:last-child");
+
+if (footerText) {
+    footerText.innerHTML =
+        `© ${new Date().getFullYear()} Monisha G. All Rights Reserved.`;
+}
