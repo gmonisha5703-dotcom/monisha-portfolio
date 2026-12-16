@@ -312,4 +312,50 @@ footer {
     .skills-container {
         grid-template-columns: repeat(2, 1fr);
     }
+    /* EDUCATION SECTION */
+#education {
+    background: #111a2e;
+}
+
+.education-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.education-card {
+    background: #17233b;
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid #a78bfa;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.education-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 5px 25px #8b5cf633;
+}
+
+.education-card h2 {
+    color: #a78bfa;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.education-card p {
+    margin-bottom: 10px;
+}
+
+.education-card span {
+    color: #c4b5fd;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .education-container {
+        grid-template-columns: 1fr;
+    }
+}
 }
