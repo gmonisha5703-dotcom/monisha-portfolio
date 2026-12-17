@@ -1,38 +1,40 @@
-// Smooth scrolling for navigation links
-document.querySelectorAll('a[href^="#"]').forEach(link => {
-    link.addEventListener("click", function (e) {
-        const target = document.querySelector(this.getAttribute("href"));
+// Back to Top Button
+const backToTop = document.querySelector("#backToTop");
 
-        if (target) {
-            e.preventDefault();
-            target.scrollIntoView({
-                behavior: "smooth"
-            });
+if (backToTop) {
+    window.addEventListener("scroll", () => {
+        if (window.scrollY > 300) {
+            backToTop.classList.add("show");
+        } else {
+            backToTop.classList.remove("show");
         }
     });
-});
 
-// Scroll reveal animation
-const sections = document.querySelectorAll(".section");
-
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add("show");
-        }
+    backToTop.addEventListener("click", () => {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
     });
-}, {
-    threshold: 0.1
-});
+}
 
-sections.forEach(section => {
-    observer.observe(section);
-});
+// Contact Form
+const contactForm = document.querySelector("#contact-form");
 
-// Footer year
-const footerText = document.querySelector("footer p:last-child");
+if (contactForm) {
+    contactForm.addEventListener("submit", function (event) {
+        event.preventDefault();
 
-if (footerText) {
-    footerText.innerHTML =
-        `© ${new Date().getFullYear()} Monisha G. All Rights Reserved.`;
+        const name = document.querySelector("#name").value;
+        const email = document.querySelector("#email").value;
+        const message = document.querySelector("#message").value;
+
+        const subject = encodeURIComponent("Portfolio Contact Message");
+        const body = encodeURIComponent(
+            `Name: ${name}\nEmail: ${email}\nMessage: ${message}`
+        );
+
+        window.location.href =
+            `mailto:gmonisha5703@gmail.com?subject=${subject}&body=${body}`;
+    });
 }
