@@ -434,4 +434,70 @@ footer {
         white-space: normal;
     }
 }
+    /* TECHNICAL SKILLS PROGRESS */
+
+.skills-section {
+    padding: 80px 9%;
+}
+
+.skills-wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.skills-box {
+    background: #101c25;
+    border: 1px solid rgba(0,255,156,0.2);
+    padding: 30px;
+    border-radius: 18px;
+}
+
+.skills-box h3 {
+    color: #00ff9c;
+    margin-bottom: 25px;
+    font-size: 22px;
+}
+
+.skill {
+    margin-bottom: 22px;
+}
+
+.skill-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 9px;
+    color: white;
+    font-size: 14px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 9px;
+    background: #263640;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-bar span {
+    display: block;
+    height: 100%;
+    width: var(--level);
+    background: linear-gradient(90deg, #00ff9c, #00d9ff);
+    border-radius: 20px;
+    animation: skillFill 1.5s ease;
+}
+
+@keyframes skillFill {
+    from { width: 0; }
+    to { width: var(--level); }
+}
+
+@media(max-width: 700px) {
+    .skills-wrapper {
+        grid-template-columns: 1fr;
+    }
+}
 }
