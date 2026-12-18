@@ -768,5 +768,53 @@ footer {
         min-height: auto;
     }
 }
-```
+/* PROJECT DESIGN FINAL FIX */
+
+.projects-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 28px;
+}
+
+.project-preview {
+    min-height: 190px;
+    width: 100%;
+}
+
+.tech-tags {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tech-tags span {
+    display: inline-flex !important;
+    padding: 8px 14px;
+    border-radius: 20px;
+    background: rgba(0, 229, 255, 0.10);
+}
+
+.project-buttons a {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none !important;
+    color: #ffffff;
+}
+
+.project-buttons .project-btn {
+    background: #00d5e8;
+    color: #07111f !important;
+}
+
+.project-buttons .github-btn {
+    color: #00e5ff !important;
+    border: 1px solid #00e5ff;
+}
+
+@media (max-width: 768px) {
+    .projects-container {
+        grid-template-columns: 1fr !important;
+    }
+}
 }
