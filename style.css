@@ -647,10 +647,11 @@ footer {
     .home-details .social-icons {
         justify-content: center;
     }
-
     .home-details .intro {
         margin-left: auto;
         margin-right: auto;
     }
 }
+    
+    
 }
