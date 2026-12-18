@@ -583,4 +583,190 @@ footer {
 .home-image {
     margin-left: auto;
     margin-right: auto;
+    ```css
+/* ===== PROFESSIONAL PROJECTS DESIGN ===== */
+
+.projects {
+    width: 100%;
+    padding: 100px 8%;
+    background: #080f1e;
+    text-align: center;
+}
+
+.projects h2 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.projects h2 span {
+    color: #00e5ff;
+}
+
+.projects-subtitle {
+    color: #aab5c5;
+    margin-bottom: 45px;
+}
+
+.projects-container {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+    text-align: left;
+}
+
+.project-card {
+    background: #101c30;
+    border: 1px solid rgba(0, 229, 255, 0.15);
+    border-radius: 18px;
+    overflow: hidden;
+    transition: 0.35s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-9px);
+    border-color: #00e5ff;
+    box-shadow: 0 12px 35px rgba(0, 229, 255, 0.13);
+}
+
+.project-preview {
+    height: 190px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    color: white;
+}
+
+.project-preview i {
+    font-size: 55px;
+}
+
+.project-preview span {
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.sales-preview {
+    background: linear-gradient(135deg, #123c55, #087e8b);
+}
+
+.pizza-preview {
+    background: linear-gradient(135deg, #572b42, #c44b62);
+}
+
+.employee-preview {
+    background: linear-gradient(135deg, #253c69, #5366ad);
+}
+
+.student-preview {
+    background: linear-gradient(135deg, #214e48, #159b83);
+}
+
+.project-info {
+    padding: 25px;
+}
+
+.project-number {
+    color: #00e5ff;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.project-info h3 {
+    color: #ffffff;
+    font-size: 22px;
+    margin: 12px 0;
+}
+
+.project-info p {
+    color: #b6c2d2;
+    line-height: 1.7;
+    font-size: 14px;
+    min-height: 70px;
+}
+
+.tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin: 20px 0;
+}
+
+.tech-tags span {
+    background: rgba(0, 229, 255, 0.09);
+    color: #00e5ff;
+    border: 1px solid rgba(0, 229, 255, 0.2);
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+.project-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.project-btn,
+.github-btn {
+    text-decoration: none;
+    padding: 11px 15px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.project-btn {
+    background: #00d5e8;
+    color: #07111f;
+}
+
+.github-btn {
+    color: #00e5ff;
+    border: 1px solid #00e5ff;
+}
+
+.project-btn:hover {
+    background: #ffffff;
+    transform: translateY(-3px);
+}
+
+.github-btn:hover {
+    background: #00e5ff;
+    color: #07111f;
+    transform: translateY(-3px);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .projects {
+        padding: 75px 5%;
+    }
+
+    .projects h2 {
+        font-size: 30px;
+    }
+
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+    .project-preview {
+        height: 160px;
+    }
+
+    .project-info p {
+        min-height: auto;
+    }
+}
+```
 }
