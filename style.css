@@ -560,3 +560,27 @@ footer {
         gap: 10px 14px;
     }
 }
+/* HOME CENTER ALIGNMENT FIX */
+
+.home {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.home-content {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.home-image {
+    margin-left: auto;
+    margin-right: auto;
+}
