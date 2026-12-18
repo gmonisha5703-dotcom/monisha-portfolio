@@ -652,6 +652,69 @@ footer {
         margin-right: auto;
     }
 }
+    /* Professional Home Section */
+
+.hero {
+    min-height: 85vh;
+    padding: 65px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* Profile Image */
+
+.hero img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #18d5c0;
+    box-shadow: 0 0 30px rgba(24, 213, 192, 0.25);
+}
+
+/* Main Heading */
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 65px);
+    font-weight: 800;
+    margin: 22px 0 10px;
+    letter-spacing: -1px;
+}
+
+/* Developer Role */
+
+.hero h2 {
+    font-size: clamp(20px, 3vw, 28px);
+    color: #a8b3c7;
+    margin-bottom: 20px;
+}
+
+/* Introduction */
+
+.hero p {
+    max-width: 720px;
+    margin: 0 auto 25px;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #a8b3c7;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+    .hero {
+        min-height: auto;
+        padding: 65px 20px;
+    }
+
+    .hero img {
+        width: 135px;
+        height: 135px;
+    }
+}
     
     
 }
