@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 
-:root{--bg:#080d18;--card:#111b2d;--primary:#18d5c0;--secondary:#42a7df;--text:#f8fafc;--muted:#a8b3c7;--border:rgba(24,213,192,.19)}
+:root{--bg:#111329;--card:#111b2d;--primary:#18d5c0;--secondary:#42a7df;--text:#f8fafc;--muted:#a8b3c7;--border:rgba(24,213,192,.19)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:100px}
 body{font-family:Poppins,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
