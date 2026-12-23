@@ -1,91 +1,133 @@
 <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR Sphere | Monisha Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 
-<html lang="en"> 
-<head>     
-<meta charset="UTF-8">   
-<meta name="viewport" content="width=device-width, initial-scale=1.0">     
-<title>HR Sphere | Monisha G\</title>   
-<link rel="stylesheet" href="style.css"> 
+    <style>
+        .project-detail{max-width:1000px;margin:auto;padding:60px 6%;text-align:left}
+        .detail-card{background:#111b2d;border:1px solid rgba(24,213,192,.2);border-radius:18px;padding:30px;margin:25px 0}
+        .detail-card h2{color:#18d5c0;margin-bottom:15px;font-size:23px}
+        .detail-card p,.detail-card li{color:#a8b3c7;font-size:14px;line-height:1.9}
+        .detail-card ul{padding-left:22px}
+        .detail-image{width:100%;max-height:400px;object-fit:contain;border-radius:14px;margin:20px 0;background:#080d18}
+        .tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+        .tags span{padding:7px 14px;border-radius:20px;background:rgba(24,213,192,.1);color:#18d5c0;font-size:12px}
+        .back-button{display:inline-block;margin-top:25px}
+    </style>
 </head>
+
 <body>
 
-<header>     
-<nav class="navbar">         
-<a href="index.html">\<strong>Monisha.Home\</strong>\</a>         
-<a href="index.html#projects">\<strong>Projects\</strong>\</a>        
-<a href="index.html#contact">\<strong>Contact\</strong>\</a>    
-</nav> 
+<header class="header">
+    <a href="index.html" class="logo">Monisha<span>.</span></a>
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
 </header>
 
-<section class="projects">
+<main class="project-detail">
 
+    <p class="section-tag">PROJECT 07</p>
 
-<p class="section-tag">PROJECT 07</p>
+    <h1>HR Sphere – <span style="color:#18d5c0;">HR Management System</span></h1>
 
-<h2>HR Sphere – HR Management System</h2>
+    <p style="color:#a8b3c7;margin-top:10px;">
+        React.js | Node.js | Express.js | MongoDB
+    </p>
 
-<p>React | Node.js | Express.js | MongoDB</p>
+    <img src="images/hr-sphere.png"
+         alt="HR Sphere Management Dashboard"
+         class="detail-image">
 
-<div class="project-image">
-    <img src="images/hr-sphere.png" alt="HR Sphere HR Management System">
-</div>
+    <div class="detail-card">
+        <h2>About the Project</h2>
+        <p>
+            HR Sphere is a full-stack Human Resource Management System
+            designed to simplify employee administration and HR activities.
+            It provides a centralized platform for managing employee
+            records, attendance, leave requests and payroll operations.
+        </p>
+    </div>
 
-<h3>About the Project</h3>
+    <div class="detail-card">
+        <h2>Project Objectives</h2>
+        <ul>
+            <li>Develop a centralized HR management application.</li>
+            <li>Manage employee information and records.</li>
+            <li>Track employee attendance.</li>
+            <li>Manage employee leave requests.</li>
+            <li>Organize payroll information.</li>
+            <li>Connect frontend applications with backend APIs.</li>
+        </ul>
+    </div>
 
-<p>
-    HR Sphere is a full-stack Human Resource Management System
-    designed to simplify HR activities and employee management.
-    It provides centralized employee information and HR operations.
-</p>
+    <div class="detail-card">
+        <h2>Tools & Technologies</h2>
+        <div class="tags">
+            <span>React.js</span>
+            <span>Node.js</span>
+            <span>Express.js</span>
+            <span>MongoDB</span>
+            <span>Mongoose</span>
+            <span>JavaScript</span>
+            <span>REST API</span>
+        </div>
+    </div>
 
-<h3>Project Objectives</h3>
+    <div class="detail-card">
+        <h2>Key Features</h2>
+        <ul>
+            <li>Admin Dashboard.</li>
+            <li>Employee Management.</li>
+            <li>Attendance Tracking.</li>
+            <li>Leave Management.</li>
+            <li>Payroll Management.</li>
+            <li>Backend API integration.</li>
+            <li>MongoDB database connectivity.</li>
+        </ul>
+    </div>
 
-<ul>
-    <li>Develop a centralized HR management system.</li>
-    <li>Manage employee information and records.</li>
-    <li>Track employee attendance.</li>
-    <li>Manage employee leave requests.</li>
-    <li>Simplify payroll management.</li>
-</ul>
+    <div class="detail-card">
+        <h2>Application Modules</h2>
+        <p>
+            Employee Module: Add and manage employee records.<br>
+            Attendance Module: Record employee attendance.<br>
+            Leave Module: Apply for and view leave requests.<br>
+            Payroll Module: Manage payroll information.
+        </p>
+    </div>
 
-<h3>Tools & Technologies</h3>
+    <div class="detail-card">
+        <h2>Project Outcome</h2>
+        <p>
+            Developed a full-stack HR management application demonstrating
+            frontend development, backend API integration and database
+            management. This project provided practical experience in
+            building and testing a web-based management system.
+        </p>
+    </div>
 
-<p>React | Node.js | Express.js | MongoDB</p>
+    <a href="https://github.com/gmonisha5703-dotcom/HR-Management-System"
+       target="_blank" rel="noopener noreferrer" class="btn">
+       <i class="fab fa-github"></i> View GitHub Repository
+    </a>
 
-<h3>Key Features</h3>
+    <br>
 
-<ul>
-    <li>Admin Dashboard.</li>
-    <li>Employee Management.</li>
-    <li>Attendance Tracking.</li>
-    <li>Leave Management.</li>
-    <li>Payroll Management.</li>
-</ul>
+    <a href="index.html#projects" class="btn btn-outline back-button">
+        ← Back to Projects
+    </a>
 
-<h3>Project Outcome</h3>
+</main>
 
-<p>
-    Developed a full-stack HR management application demonstrating
-    frontend development, backend integration and database management.
-</p>
-
-<br>
-
-<a href="https://github.com/gmonisha5703-dotcom/HR-Management-System"
-   target="_blank" rel="noopener noreferrer" class="project-btn">
-    View Source Code
-</a>
-
-<br><br>
-
-<a href="index.html#projects" class="project-btn">
-    ← Back to Projects
-</a>
-
-
-</section>
-
-<script src="script.js">\</script>
+<footer>
+    <p>© 2026 Monisha G | Portfolio</p>
+</footer>
 
 </body>
-\</html>
+</html>
