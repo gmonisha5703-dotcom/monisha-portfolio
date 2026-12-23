@@ -338,5 +338,15 @@ footer{text-align:center;padding:25px 6%;font-size:13px;color:var(--muted);backg
         font-size: 30px;
     }
 }
+/* PREMIUM PORTFOLIO BACKGROUND DESIGN */
+
+body {
+    background:
+        radial-gradient(ellipse at 10% 15%, rgba(83, 56, 160, 0.22), transparent 35%),
+        radial-gradient(ellipse at 90% 35%, rgba(24, 120, 170, 0.18), transparent 38%),
+        radial-gradient(ellipse at 50% 90%, rgba(80, 40, 130, 0.16), transparent 40%),
+        linear-gradient(135deg, #080d18, #111329, #0b1425);
+    background-attachment: fixed;
+}
 
 
